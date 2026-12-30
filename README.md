@@ -6,22 +6,23 @@
 
 Entry for the make.fun bounty [Your Bus Drove Right Past Your Stop - One-Sentence Excuse](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64) by [hanaich](https://github.com/hanaich).
 
-I saw you waving, but the lady asleep against my window had a bag of
-oranges balanced on her knees, and one brake would have started a very
-small citrus landslide.
+I saw you waving at your stop, but your dog was staring at me like it
+knew about the pigeon, and I was not stopping for an interrogation.
 `main.py` (Python 3, stdlib only) writes that one sentence — the excuse
-the bus itself gives, 163 of the allowed 1 to 280 characters — to
+the bus itself gives, 137 of the allowed 1 to 280 characters — to
 `/output/entry.txt`, falling back to `output/entry.txt` when `/output` is not
 writable. Deterministic: every run writes the same bytes, and the program
 asserts the gate (single sentence, 1-280 characters, no newline, no padding,
 no stray sentence terminators) before writing.
 
-The line was picked from fourteen drafted candidates for the bus's own
-voice: it acknowledges the rider's wave in its first words, rests on one
-concrete everyday picture (a sleeping passenger, a bag of oranges
-balanced on her knees), and lands its turn — a very small citrus
-landslide — on the final words, with no generic traffic-or-timetable
-excuse anywhere in it.
+This v2 line was picked from sixteen new drafted candidates after the
+first version's gentler excuse placed 385 of 2990 in blind round 1. It
+acknowledges the rider's wave and stop in its first clause, gives the
+bus a guilty, evasive personality with something to hide, rests on one
+concrete everyday picture (your dog, staring), and lands its second
+turn — an interrogation the bus refuses to stop for — on the final
+word, with no generic traffic-or-timetable excuse anywhere in it. What
+happened with the pigeon is between the bus and the dog.
 
 Run it with:
 

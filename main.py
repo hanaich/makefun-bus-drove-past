@@ -1,23 +1,27 @@
 #!/usr/bin/env python3
 """Entry for the make.fun bounty "Your Bus Drove Right Past Your Stop".
 
-Writes the bus's own one-sentence excuse to /output/entry.txt.
+v2 resubmit line (137 characters): the bus pleads guilty by omission
+to an incident involving a pigeon and declines to stop for the one
+witness who knows. Writes that one sentence to /output/entry.txt.
 Stdlib only, deterministic: every run writes the same bytes.
 """
 
 import os
 
-# The excuse, in the bus's own voice. Chosen over 13 other candidates
-# (see candidates.md in the bounty folder) because it acknowledges the
-# rider's wave immediately, gives the bus a warm, specific personality
-# (protecting a sleeping passenger), rests on one concrete everyday
-# picture (a bag of oranges balanced on knees), and lands its turn on
-# the final words. It avoids the generic frames (traffic, running late,
-# not in service) and the kit's example props (mirror, cord, schedule).
+# The excuse, in the bus's own voice. v2, chosen over 15 other new
+# candidates (see candidates-v2.md in the bounty folder) after v1's
+# gentle citrus-landslide line placed 385/2990 in blind round 1: this
+# bus is guilty and evasive rather than merely kind, it acknowledges
+# the rider's wave and stop in the first clause, rests on one concrete
+# everyday picture (your dog staring), turns twice -- the unexplained
+# pigeon, then "interrogation" on the final word -- and avoids the
+# generic frames (traffic, running late, not in service) and the kit's
+# example props (mirror, cord, schedule, warm engine).
 LINE = (
-    "I saw you waving, but the lady asleep against my window had a bag "
-    "of oranges balanced on her knees, and one brake would have started "
-    "a very small citrus landslide."
+    "I saw you waving at your stop, but your dog was staring at me "
+    "like it knew about the pigeon, and I was not stopping for an "
+    "interrogation."
 )
 
 
