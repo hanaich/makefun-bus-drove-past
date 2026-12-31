@@ -1,27 +1,31 @@
 #!/usr/bin/env python3
 """Entry for the make.fun bounty "Your Bus Drove Right Past Your Stop".
 
-v2 resubmit line (137 characters): the bus pleads guilty by omission
-to an incident involving a pigeon and declines to stop for the one
-witness who knows. Writes that one sentence to /output/entry.txt.
+v3 final line (140 characters): the bus declines to brake because a
+passenger has a cactus clamped between his knees and the whole row
+would pay for it. Writes that one sentence to /output/entry.txt.
 Stdlib only, deterministic: every run writes the same bytes.
 """
 
 import os
 
-# The excuse, in the bus's own voice. v2, chosen over 15 other new
-# candidates (see candidates-v2.md in the bounty folder) after v1's
-# gentle citrus-landslide line placed 385/2990 in blind round 1: this
-# bus is guilty and evasive rather than merely kind, it acknowledges
-# the rider's wave and stop in the first clause, rests on one concrete
-# everyday picture (your dog staring), turns twice -- the unexplained
-# pigeon, then "interrogation" on the final word -- and avoids the
-# generic frames (traffic, running late, not in service) and the kit's
-# example props (mirror, cord, schedule, warm engine).
+# The excuse, in the bus's own voice. v3, chosen over 19 other new
+# candidates (see candidates-v3.md in the bounty folder). Board
+# lesson: v1's warm physical cause-and-effect (oranges balanced on a
+# sleeping lady's knees, one brake starting a citrus landslide,
+# 385/2990, score 620856) beat v2's abstract guilty bus (dog, pigeon,
+# "interrogation", 531/3803, score 582769), so v3 keeps v1's engine
+# and sharpens it: one instantly visual everyday picture (a cactus
+# clamped between a passenger's knees in seat five), higher stakes
+# (the whole row, not one lady), a shorter setup, and the punch on a
+# single final word, "acupuncture", that is literal and surprising
+# at once. It acknowledges the wave in the first three words and
+# avoids the generic frames (traffic, running late, not in service)
+# and the kit's example props (mirror, cord, schedule, warm engine).
 LINE = (
-    "I saw you waving at your stop, but your dog was staring at me "
-    "like it knew about the pigeon, and I was not stopping for an "
-    "interrogation."
+    "I saw you waving, but the man in seat five had a cactus clamped "
+    "between his knees, and one brake would have given the whole row "
+    "acupuncture."
 )
 
 
